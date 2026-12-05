@@ -4,6 +4,16 @@ InternOps is an enterprise-grade workforce management platform designed to strea
 
 ---
 
+## 🌐 Live Deployments
+
+| Service | Platform | Live URL |
+| :--- | :--- | :--- |
+| **Frontend** | Vercel | https://intern-ops-virid.vercel.app/ |
+| **Backend API** | Render | https://internops-backend.onrender.com/ |
+| **AI Service** | Render | https://internops-ai-service.onrender.com/ |
+
+---
+
 ## Features
 
 - **Hierarchical RBAC**: 5-tier role system (Admin to Intern) with ownership validation.
